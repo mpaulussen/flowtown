@@ -1,0 +1,60 @@
+# Mögliche Kooperation: Flowtown und Snell (Entwurf)
+
+Stand: 07.12.2026. Quelle zu Snell: öffentliche Angaben auf [getsnell.de](https://getsnell.de/) und [Über Snell](https://getsnell.de/ueber). Die Seite selbst konnte aus der Entwicklungsumgebung nicht gelesen werden, die Angaben stammen aus Suchergebnissen und sind vor einer Anfrage zu prüfen.
+
+## Was Snell nach den öffentlichen Angaben ist
+
+- Kostenlose Live-Karte für Züge in NRW und Rheinland-Pfalz (RRX, RE, RB, S-Bahn, KVB), mit Verspätungen und Störungen aus Hinweisen der Fahrgäste.
+- Hilfe bei Verspätungen ab 20 Minuten: Alternativen und Hinweis, wie man bis zu 30 Euro (nachts 60 Euro) über die Mobilitätsgarantie NRW zurückbekommt.
+- Verbindungssuche für Regionalzüge, RRX und Fernverkehr mit Anschluss-Check.
+- Werbefrei, ohne Konto, Standorte werden nach 30 Minuten gelöscht.
+- Unabhängig von den Verkehrsunternehmen, entwickelt von Severin Wolff in Köln. iPhone-App „Snell“.
+
+## Was Flowtown ist
+
+- Barrierefreie Wegauskunft für Bielefeld und weitere Orte, mit Sprache, Quelle und Stand.
+- Nahverkehr einschließlich Stadtbahn und Bus (Bielefeld, Mönchengladbach, Heilbronn), Aufzugsstatus der Bahn, Hinweise zur Barrierefreiheit.
+- Ehrliche Antworten: „keine Angabe“, wenn nichts belegt ist. Fehlerquote wird veröffentlicht.
+
+## Wo sich beides ergänzt
+
+| Thema | Snell | Flowtown |
+|---|---|---|
+| Live-Züge in NRW | ja, Karte und Verspätungen | nur Fahrplan und DB-Daten, keine eigene Live-Karte |
+| Nahverkehr Bus und Stadtbahn | nicht genannt | ja (Bielefeld, Mönchengladbach, Heilbronn) |
+| Barrierefreiheit | nicht genannt | Kern des Angebots |
+| Entschädigung bei Verspätung | ja, mit Hinweis zum Anspruch | nicht vorhanden |
+| Sprachbedienung für Menschen mit Sehbeeinträchtigung | nicht genannt | ja |
+
+Der Berührungspunkt ist klar: Wer mit Behinderung im Zug unterwegs ist und verspätet ankommt, braucht die Verspätungsinfo und den Anspruch auf Entschädigung.
+
+## Mögliche Formen der Zusammenarbeit
+
+1. **Gegenseitige Verweise (geringster Aufwand).** Flowtown verweist bei Zugverspätungen auf Snell als Quelle für Live-Daten, Snell verweist auf Flowtown für barrierefreie Wege. Kein Geld, keine Datenweitergabe.
+2. **Gemeinsamer Hinweis zur Mobilitätsgarantie.** Ein gemeinsamer Ratgeber „Zug zu spät, mit Behinderung: Was dir zusteht“. Flowtown ergänzt Barrierefreiheit und Hilfe beim Umsteigen, Snell die Entschädigung.
+3. **Testpersonen.** Snell-Nutzende mit Behinderung als Teilnehmende für den Nutzertest (Phase 2, T1). Das braucht Zustimmung der Personen und eine klare Datenschutzregel, weil Standortdaten im Spiel sind.
+4. **Datenaustausch (nur mit Prüfung).** Snell-Hinweise zu Störungen an Bahnhöfen mit Aufzügen als zusätzliche Quelle für Flowtown. Das setzt voraus, dass Lizenz und Nutzungsbedingungen das erlauben und die Angaben als Meldung gekennzeichnet werden. Umgekehrt keine Weitergabe von Flowtown-Daten ohne Prüfung.
+
+## Was ich vorher klären würde
+
+- **Geschäftsmodell und Unabhängigkeit von Snell:** Snell wirbt mit „ohne Werbung“. Wir sollten wissen, wie es finanziert wird, bevor wir zusammenarbeiten.
+- **Datenschutz:** Flowtown wirbt mit Datensparsamkeit. Keine Standortdaten an Dritte ohne Zustimmung.
+- **Keine Empfehlung im Namen der anderen:** Verweise nur, wenn Snell das ausdrücklich bestätigt.
+- **Kein Auftritt als Partner, bevor etwas vereinbart ist.** Bis dahin nur als „Quelle“ oder „Verweis“ nennen.
+
+## Entwurf einer Erstanfrage (nicht gesendet)
+
+Betreff: Mögliche Zusammenarbeit: barrierefreie Wege und Zugverspätungen
+
+Hallo,
+
+ich entwickle die Prototyp-App Flowtown. Sie hilft Menschen mit Mobilitäts- und Sehbeeinträchtigung, barrierefreie Wege zu finden, mit Quelle und Stand zu jeder Angabe. Ihre Live-Karte für Züge in NRW und das Angebot zur Mobilitätsgarantie ergänzen das gut.
+
+Ich würde gern prüfen, ob wir uns gegenseitig verweisen oder gemeinsam einen Hinweis für Menschen mit Behinderung bei Zugverspätungen machen können. Dazu hätte ich drei Fragen:
+1. Wie finanziert sich Snell, und gibt es Pläne für Partnerschaften?
+2. Dürfen wir auf Snell als Quelle für Live-Zugdaten verweisen?
+3. Hätten Sie Interesse, Nutzende mit Behinderung für einen Test zu vermitteln, mit Zustimmung und ohne Weitergabe von Standortdaten?
+
+Viele Grüße
+[Name]
+[Kontakt]
