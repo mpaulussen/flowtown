@@ -133,3 +133,53 @@ Beispiel: Die Bahn hat 15 Minuten Verspätung und der Anschluss am Bahnhof wird 
 **Was Flowtown davon hat:** Die Live-Lage des Zuges an einer Stelle, die wir nicht selbst bauen müssen.
 
 **Zu prüfen vor dem Start:** Snell muss den Verweis ausdrücklich erlauben, und der Link darf nur auf öffentliche Seiten zeigen.
+
+## Überarbeitung: USP, Sprache für Ältere, gemeinsame Quellen
+
+### Der Kern von Flowtown: eine Hilfe je Art der Einschränkung
+
+Flowtown fragt beim ersten Start, welche Einschränkung vorliegt (mehrere möglich), und passt danach an:
+- **Rollstuhl und Rollator:** Abfahrten und Wege mit Stufen- und Aufzugsangaben, Hinweis auf belegte Angaben.
+- **Sehen:** Sprachausgabe, Begrüßung, Bedienung ausschließlich über Sprache und Screenreader, keine doppelten Ansagen.
+- **Hören:** alle Angaben als Text, Warnungen zusätzlich sichtbar, Eingabe über ein Textfeld („Schreiben“).
+- **Lernen (einfache Sprache):** kurze Sätze, eine Aussage pro Bildschirm.
+- **Ruhe und wenig Reize:** nur die nächste Abfahrt, zuerst das Wichtigste.
+- **Begleitung:** Hilfe beim Ein- und Aussteigen steht vorn.
+- **Ältere:** große Schrift, Sprache statt Tippen, wenige Schritte.
+
+Das ist das, was Snell nicht bietet: eine Antwort, die auf die Art der Einschränkung zugeschnitten ist.
+
+### Sprachsteuerung für ältere Menschen
+
+Ältere Menschen sprechen oft lieber, als dass sie tippen. Flowtown hat dafür einen großen Sprachknopf, Seitenwechsel per Sprache („Karte“, „Tipps“, „Einstellungen“) und Fragen in ganzen Sätzen. Das gilt ausdrücklich auch für die Gruppe „Ältere“ im Modus Einfach.
+
+### Gemeinsame und eigene Quellen
+
+Beide Seiten nutzen:
+- Fahrplan- und Echtzeitdaten von DELFI und der Bahn (dieselbe Grundlage),
+- den moBiel-Fahrplan aus dem NRW-Open-Data-Portal für Bielefeld.
+
+Flowtown ergänzt zusätzlich **städtische Open-Data-Angaben**:
+- Bielefeld: Haltestellen mit Aufzügen, Toiletten, Behindertenparkplätzen und Ampeln (aus dem städtischen Datenbestand, mit Lizenzprüfung).
+- Heilbronn: Fahrplan der Stadtwerke (HNV), Baustellen und Umbauten laut Pressemitteilung, Landesdaten zur Barrierefreiheit.
+- Mönchengladbach: Haltestellen aus OpenStreetMap, Parkplatz-Portal der Stadt.
+
+Das Ergebnis: Snell zeigt die Fahrt. Flowtown zeigt zusätzlich, was am Bahnhof und auf dem Weg gilt, mit der Quelle jeder Angabe.
+
+### Überarbeiteter Entwurf der Erstanfrage
+
+Betreff: Kurze Frage zu einer Zusammenarbeit: Snell und Flowtown
+
+Hallo,
+
+ich entwickle die Prototyp-App **Flowtown** für Menschen mit Mobilitäts-, Seh- und Hörbeeinträchtigung sowie für ältere Menschen und Menschen, die Begleitung brauchen. Die App fragt beim Start die Art der Einschränkung ab und passt Hilfe und Sprache danach an, mit Sprachsteuerung und Quelle zu jeder Angabe.
+
+Wir nutzen dieselben Grundlagen wie Sie (DELFI, Fahrplan- und Echtzeitdaten der Bahn). Flowtown ergänzt zusätzlich städtische Open-Data-Angaben zu Aufzügen, Umbauten und Haltestellen. Snell zeigt, was im Zug passiert, Flowtown, was am Bahnhof und auf dem Weg gilt.
+
+Ich würde gern kurz mit Ihnen sprechen, ob es für einen ersten, einfachen Schritt Interesse gibt: Flowtown verlinkt bei Zugverbindungen auf Snell, Snell verweist auf Flowtown für barrierefreie Wege am Bahnhof. Ohne Datenaustausch und ohne Konto.
+
+Hätten Sie 20 Minuten in den nächsten zwei Wochen?
+
+Viele Grüße
+[Name]
+[Telefon oder E-Mail]
