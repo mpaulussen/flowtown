@@ -75,3 +75,45 @@ Viele Grüße
 4. Welche Lizenz gilt für die VRS-Daten, und wie sieht Snell das bei der Nutzung?
 5. Wie plant Snell den Umstieg von der Timetables-API auf die neue Schnittstelle (OpenBoards), und würden Sie sich dazu mit uns austauschen?
 6. Wie ist die Zukunft von „Snell Plus“ geplant, und gibt es Pläne für Partnerschaften, die nicht auf Werbung beruhen?
+
+## Gemeinsame Idee: „Fahren, Bleiben, Gehen“
+
+Die Trennung ist einfach zu erklären und deckt sich mit dem, was jede Seite gut kann:
+
+- **Fahren = Snell.** Der Zug ist unterwegs: Wo ist er, hat er Verspätung, fällt er aus, was gilt bei Verspätung?
+- **Bleiben und Gehen = Flowtown.** Vor der Fahrt und nach dem Aussteigen: Wie komme ich zum Bahnhof, ist der Weg stufenfrei, gibt es einen Aufzug, wie komme ich vom Gleis zum Ziel, wo ist Hilfe?
+
+Eine Reise besteht aus beidem. Gemeinsam heißt das: Snell erzählt, was im Zug passiert, Flowtown erzählt, was am Bahnhof und auf dem Weg passiert.
+
+### Was der Nutzer davon hat
+
+Beispiel: Die Bahn hat 15 Minuten Verspätung und der Anschluss am Bahnhof wird eng.
+- **Snell:** zeigt die Verspätung und den Anspruch auf Entschädigung.
+- **Flowtown:** zeigt den nächsten Anschluss, den Weg zum Gleis mit Aufzug und die Hilfe am Bahnhof.
+
+### Ablauf in drei Stufen
+
+1. **Verweis (sofort möglich).** Flowtown verweist bei Zugfahrten auf Snell für die Live-Lage, Snell verweist auf Flowtown für den Weg am Bahnhof. Kein Datenaustausch, kein Vertrag.
+2. **Gemeinsamer Hinweis (ein bis zwei Wochen).** Ein kurzer Ratgeber „Zug verspätet, mit Behinderung: was du beachten solltest“, von beiden Seiten geprüft.
+3. **Gemeinsame Funktion (nur, wenn beide es wollen).** Im Modus Einfach ein Knopf „Zug verspätet?“. Er zeigt die Verspätung von Snell und die barrierefreie Alternative von Flowtown. Erst hier fließen Daten zusammen, und das wird vorher vertraglich geregelt.
+
+### Was wir dafür klären müssen
+
+- **Datenaustausch:** welche Snell-Angaben (Verspätung, Ausfall) Flowtown anzeigen darf und mit welcher Quelle und welchem Stand.
+- **Lizenz:** die Bedingungen für die Weitergabe der Bahn- und VRS-Daten (siehe Abschnitt oben).
+- **Nutzerstandort:** Flowtown gibt keine Standortdaten an Snell weiter, Snell gibt keine Standortdaten von Mitfahrenden an Flowtown.
+- **Meldungen:** Fahrgastmeldungen erscheinen nur als „von Fahrgästen gemeldet“, nie als Tatsache.
+- **Marke:** beide bleiben eigenständig, sichtbar als Partner, nicht als eine App.
+
+### Entscheidungen, die wir noch brauchen
+
+1. Reicht Stufe 1 für den Anfang, oder soll es sofort Stufe 2 sein?
+2. Soll die gemeinsame Funktion im Modus Einfach liegen oder im Modus Standard?
+3. Wer pflegt den gemeinsamen Hinweis (Stufe 2), und wer prüft ihn?
+
+### Was ich nicht vorschlage
+
+- Keine gemeinsame Rangliste, kein Quiz und keine Spiele in den gemeinsamen Funktionen.
+- Keine Übernahme des Snell-Pendelzugs in Flowtown, bevor Datenschutz und Einwilligung geklärt sind.
+
+*Entwurf, nichts davon ist mit Snell besprochen.*
