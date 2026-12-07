@@ -58,3 +58,20 @@ Ich würde gern prüfen, ob wir uns gegenseitig verweisen oder gemeinsam einen H
 Viele Grüße
 [Name]
 [Kontakt]
+
+## Was die Nutzungsbedingungen und der Hinweis zeigen (Stand der Seite: 11.11.2026)
+
+- **Betreiber:** Severin Wolff allein, in Köln. Ähnlich klein wie Flowtown, also Gespräche auf Augenhöhe.
+- **Geschäftsmodell:** kostenlos, aber mit „Snell Plus“ (kostenlose Warteliste). Das ist der erste Hinweis auf eine spätere Bezahlfunktion. Das passt zu unserer offenen Frage nach der Finanzierung.
+- **Datenquellen:** DELFI, Verkehrsverbund Rhein-Sieg, die Timetables-API der Deutschen Bahn (CC BY 4.0) und für Bielefeld der moBiel-Fahrplan aus dem Open-Data-Portal opendata-oepnv.de. Die Bielefelder Quelle nutzen wir selbst nicht, sie ist ein möglicher gemeinsamer Bezug.
+- **Lizenzen:** Snell nennt für den VRS zwei verschiedene Lizenzen (CC BY 4.0 bei Open.NRW, Datenlizenz Zero 2.0 beim VRS). Das ist derselbe Fall, den unsere Checkliste (`STADT-DATEN.md`) verlangt: vor der Nutzung die Lizenz klären.
+- **Echtzeit der Bahn:** Snell nutzt die Timetables-API. Diese API wird laut unserer Liste (V13 in `TODO.md`) abgelöst. Für beide Seiten ein gemeinsames Problem, bei dem man sich abstimmen kann.
+- **Meldungen von Fahrgästen:** werden ohne Prüfung angezeigt, Standorte von Mitfahrenden werden geteilt. Das ist das Gegenstück zu unserer Regel „belegt oder keine Angabe“. Wir dürfen keine Standortdaten von Dritten übernehmen.
+- **Haftung und Hinweise:** Snell schließt die Richtigkeit der Daten aus. Das ist üblich, Flowtown macht es mit der Quellenangabe und dem Stand genauer.
+- **Alter:** ab 16 Jahren, mit Zustimmung der Eltern darunter. Für Flowtown relevant, weil Jugendliche mit Behinderung die App nutzen können.
+
+### Ergänzte Fragen für die Erstanfrage
+
+4. Welche Lizenz gilt für die VRS-Daten, und wie sieht Snell das bei der Nutzung?
+5. Wie plant Snell den Umstieg von der Timetables-API auf die neue Schnittstelle (OpenBoards), und würden Sie sich dazu mit uns austauschen?
+6. Wie ist die Zukunft von „Snell Plus“ geplant, und gibt es Pläne für Partnerschaften, die nicht auf Werbung beruhen?
