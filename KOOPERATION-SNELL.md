@@ -117,3 +117,19 @@ Beispiel: Die Bahn hat 15 Minuten Verspätung und der Anschluss am Bahnhof wird 
 - Keine Übernahme des Snell-Pendelzugs in Flowtown, bevor Datenschutz und Einwilligung geklärt sind.
 
 *Entwurf, nichts davon ist mit Snell besprochen.*
+
+## Stufe A: „Live in Snell“ (ohne Daten, sofort möglich)
+
+**Was der Nutzer sieht:**
+- In Flowtown: bei einer Zugverbindung ein Knopf „Live in Snell“. Er öffnet die Verbindung in Snell, ohne Anmeldung, ohne Übergabe von Personendaten.
+- In Snell: ein Hinweis „Barrierefrei am Bahnhof? Flowtown zeigt Aufzüge und stufenfreie Wege.“ mit Verweis auf Flowtown.
+
+**Was dafür technisch nötig ist:** nur Verlinkungen (Links mit Linie, Bahnhof und Uhrzeit, keine Kennung). Kein Konto, kein Datenaustausch.
+
+**Datenschutz:** Der Link enthält nur Fahrtangaben, keinen Standort und keine Einschränkung. Die Angaben, die Flowtown über den Nutzer hat, gehen nicht an Snell.
+
+**Was Snell davon hat:** Nutzende, die nach Barrierefreiheit fragen, bekommen einen Hinweis auf eine Quelle, die Snell nicht selbst bietet.
+
+**Was Flowtown davon hat:** Die Live-Lage des Zuges an einer Stelle, die wir nicht selbst bauen müssen.
+
+**Zu prüfen vor dem Start:** Snell muss den Verweis ausdrücklich erlauben, und der Link darf nur auf öffentliche Seiten zeigen.
